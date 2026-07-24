@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 import { useLogout } from "@/hooks/use-auth";
 import { cn } from "@/lib/utils";
-// import { StorageWidget } from "@/components/library/storage-widget";
+import { StorageWidget } from "@/components/library/storage-widget";
 import { ModeToggle } from "@/components/ui/mode-toggle";
 import { Spinner } from "@/components/ui/spinner";
 import type { User } from "@/lib/api";
@@ -38,7 +38,7 @@ export function SidebarNav({ user, onNavigate }: SidebarNavProps) {
       <div className="border-b border-sidebar-border px-5 py-5">
         <div className="flex items-center gap-3">
           <div className="flex size-9 items-center justify-center rounded-xl bg-primary/15 text-primary">
-          <Image src={"/logo2.svg"} alt="logo" width={36} height={36} />
+            <Image src="/logo2.svg" alt="logo" width={36} height={36} className="size-9 h-auto w-auto" />
           </div>
           <div className="min-w-0">
             <p className="truncate text-sm font-semibold text-sidebar-foreground">Google Photos</p>
@@ -71,7 +71,7 @@ export function SidebarNav({ user, onNavigate }: SidebarNavProps) {
       </nav>
 
       <div className="mt-auto space-y-3 border-t border-sidebar-border px-3 py-4">
-        {/* <StorageWidget /> */}
+        <StorageWidget />
 
         {user && (
           <div className="rounded-xl bg-sidebar-accent/40 px-3 py-2.5">
